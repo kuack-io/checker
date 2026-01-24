@@ -1,3 +1,12 @@
+## [1.0.13](https://github.com/kuack-io/checker/compare/1.0.12...1.0.13) (2026-01-24)
+
+### Dependencies
+
+* **deps:** bump serde_json from 1.0.148 to 1.0.149 ([1adeb41](https://github.com/kuack-io/checker/commit/1adeb411b1c80a0a15d3ad004eefec52418da181))
+* **deps:** bump tokio from 1.48.0 to 1.49.0 ([09c815d](https://github.com/kuack-io/checker/commit/09c815df27408adf88bfeb78ee1bba023cd64e36))
+* **deps:** bump url from 2.5.7 to 2.5.8 ([af047bb](https://github.com/kuack-io/checker/commit/af047bb22aced914b7f460cdf0b98559dd078c55))
+* **deps:** bump wasm-bindgen-test from 0.3.56 to 0.3.58 ([6348fd7](https://github.com/kuack-io/checker/commit/6348fd7a90386d2629b4279a6d218a0893b2685d))
+
 ## [1.0.12](https://github.com/kuack-io/checker/compare/1.0.11...1.0.12) (2025-12-28)
 
 ### Dependencies
