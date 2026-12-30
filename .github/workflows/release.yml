@@ -50,7 +50,7 @@ jobs:
           cp -R pkg dist/wasm/pkg
           cp test-browser.html dist/wasm/
       - name: Upload build outputs
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: release-build
           path: dist
@@ -93,7 +93,7 @@ jobs:
           RELEASE_DIST_DIR: dist
       - name: Upload packaged release artifacts
         if: steps.semantic.outputs.new_release_published == 'true'
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: release-artifacts
           path: release-artifacts
