@@ -70,7 +70,7 @@ jobs:
           fetch-depth: 0
           token: ${{ secrets.SEMANTIC_RELEASE_TOKEN }} # we shouldn't use default token here! It will be cached and will break semantic release!
       - name: Download build outputs
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: release-build
           path: dist
@@ -113,7 +113,7 @@ jobs:
         with:
           fetch-depth: 1
       - name: Download raw build outputs
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: release-build
           path: dist
